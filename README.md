@@ -3,7 +3,7 @@
 # Mulamba Pius *(Marlon)*
 ### Software Engineer · Full-Stack Developer · Founder of [Nexfi](https://nexfi.org.uk)
 
-`Next.js` · `Vue.js` · `TypeScript` · `Python (Django / Flask)` · `PostgreSQL` · `Linux`
+`Next.js` · `Vue.js`  · `Python (Django / Flask)` · `PostgreSQL` · `Linux`
 
 [![Website](https://img.shields.io/badge/Nexfi-nexfi.org.uk-060606?style=for-the-badge&logo=vercel&logoColor=f2f2ef)](https://nexfi.org.uk)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marlon_Pius_Mulamba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marlon-pius-mulamba-89882a242)
