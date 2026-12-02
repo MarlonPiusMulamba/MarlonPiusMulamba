@@ -8,7 +8,7 @@
 [![Website](https://img.shields.io/badge/Nexfi-nexfi.org.uk-060606?style=for-the-badge&logo=vercel&logoColor=f2f2ef)](https://nexfi.org.uk)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marlon_Pius_Mulamba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marlon-pius-mulamba-89882a242)
 [![Email](https://img.shields.io/badge/Email-marlonpius163@gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marlonpius163@gmail.com)
-[![Handle](https://img.shields.io/badge/aka-@pythonsista-27272a?style=for-the-badge&logo=python&logoColor=white)](https://github.com/MarlonPiusMulamba)
+[![Handle](https://img.shields.io/badge/aka-@pythonista-27272a?style=for-the-badge&logo=python&logoColor=white)](https://github.com/MarlonPiusMulamba)
 
 </div>
 
