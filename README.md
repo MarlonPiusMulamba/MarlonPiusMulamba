@@ -1,7 +1,7 @@
 <div align="center">
 
 # Mulamba Pius *(Marlon)*
-### Software Engineer · Frontend & Full-Stack Developer · Founder of [Nexfi](https://nexfi.org.uk)
+### Software Engineer · Full-Stack Developer · Founder of [Nexfi](https://nexfi.org.uk)
 
 `Next.js` · `Vue.js` · `TypeScript` · `Python (Django / Flask)` · `PostgreSQL` · `Linux`
 
